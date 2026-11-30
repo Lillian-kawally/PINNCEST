@@ -1,0 +1,36 @@
+b0: 3.0
+b1: [0.6,1.0,2.0]
+ts: 3.0
+inhomogeneity:
+  b0: [-0.5,0.5]
+  b1: [0,1.2]
+water_pool:
+  f: 1.0
+  t1rng: [0.5,3.5]
+  t2rng: [0.01,2.0]
+mt_pool:
+  t1: 1.0
+  k: 20.0
+  dw: 0.0
+  lineshape: SuperLorentzian
+  frng: [0.0, 0.1]
+  t2rng: [0.0, 3.0E-4]
+cest_pool:
+  Guan:
+    t1: 1.0
+    t2: 0.015
+    dw: 1.9
+    frng: [0.0,500.0]
+    krng: [0.0,1100.0]
+  Amide:
+    t1: 1.0
+    t2: 0.015
+    dw: 3.5
+    frng: [0.0,500.0]
+    krng: [0.0,80.0]
+  Amine:
+    t1: 1.0
+    t2: 0.015
+    dw: 2.9
+    frng: [0.0,500.0]
+    krng: [0.0,5000]
