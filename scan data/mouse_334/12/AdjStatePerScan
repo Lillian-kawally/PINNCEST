@@ -1,0 +1,26 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-06-10 06:36:47.946 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_1_1_334/12/AdjStatePerScan
+$$ process /opt/PV6.0.1/prog/mod/pipe
+##$AdjScanStateCompleted=Yes
+##$AdjScanStateAdjName=( 2, 128 )
+<SHIM_Scan> <RCVR_Standard>
+##$AdjScanStateCategory=( 2 )
+SHIM RCVR
+##$AdjScanStateTime=( 2 )
+<2025-06-10T06:36:31,521+0800> <2025-06-10T06:36:31,613+0800>
+##$AdjScanStateExpno=( 2 )
+12 12
+##$AdjScanStateState=( 2 )
+adj_successful adj_successful
+##$AdjScanStateResultId=( 2, 65 )
+<2.16.756.5.5.100.8323328.58481.1749508591.14> 
+<2.16.756.5.5.100.8323328.58481.1749508591.15>
+##$AdjScanStateMethod=( 2, 128 )
+<Bruker:AdjShim> <Bruker:RAREVTR>
+##END=
+$$ File finished by PARX at 2025-06-10 06:36:47.946 +0800

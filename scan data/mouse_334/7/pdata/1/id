@@ -1,0 +1,12 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-06-10 05:34:40.327 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_1_1_334/7/pdata/1/id
+$$ process /opt/PV6.0.1/prog/mod/pipe
+##$DATASET_KEY=( 65 )
+<2.16.756.5.5.100.8323328.27224.1749504880.14>
+##END=
+$$ File finished by PARX at 2025-06-10 05:34:40.327 +0800

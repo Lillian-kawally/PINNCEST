@@ -1,0 +1,63 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-06-10 06:41:28.147 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_1_1_334/12/pdata/2/isa
+$$ process /opt/PV6.0.1/prog/mod/xtip
+##$ISA_calc_image=Yes
+##$ISA_first_image=0
+##$ISA_num_images=9
+##$ISA_image_incr=1
+##$ISA_points_number=9
+##$ISA_points_used=9
+##$ISA_points=( 9 )
+(Yes, 143.10394837858, 19.5434558441721, 23.7154117918578, 0) (Yes, 
+275.474848260022, 33.158757079882, 42.6031629767084, 0) (Yes, 
+428.080296397231, 47.2727652550366, 59.9584990018405, 0) (Yes, 
+608.242532395311, 61.4274734924056, 78.0312514913366, 0) (Yes, 
+828.155819924099, 75.4281088457865, 94.8953002508244, 0) (Yes, 
+1110.47719977036, 87.5073620598487, 112.659065268768, 0) (Yes, 
+1505.30637105021, 102.249235823017, 130.066383362546, 0) (Yes, 
+2167.20808933138, 116.387326088929, 150.223643110306, 0) (Yes, 
+4955.53194837858, 132.874399920536, 172.285988887734, 0)
+##$ISA_x_axis=( 80 )
+<recovery time [msec]>
+##$ISA_x_values=( 9 )
+143.10394837858 275.474848260022 428.080296397231 608.242532395311 
+828.155819924099 1110.47719977036 1505.30637105021 2167.20808933138 
+4955.53194837858
+##$ISA_scaling=Lin_Scaling
+##$ISA_divisor=1
+##$ISA_func_name=( 32 )
+<t1sat>
+##$ISA_func_desc=( 80 )
+<T1 saturation recovery>
+##$ISA_force_reinit=No
+##$ISA_bypass_fit=No
+##$ISA_save_fixed=No
+##$ISA_pars_number=3
+##$ISA_pars_variable=2
+##$ISA_pars=( 3 )
+(No, <absolute bias>, 0, -2147483647, 2147483647, 0, 0, 1) (Yes, <signal 
+intensity>, 0, 1.19209289550781e-07, 2147483647, 1.49547433312158, 
+0.196805778236638, 1) (Yes, <T1 relaxation time [ms]>, 1.19209289550781e-07, 
+1.19209289550781e-07, 2147483647, 1.19209289550781e-07, 0, 1)
+##$ISA_pars_list=( 3 )
+1 2 0
+##$ISA_tolerance=0.000345266983001244
+##$ISA_max_iter=255
+##$ISA_skip_iter=1
+##$ISA_mat_solv=Gauss
+##$ISA_min_std=1.19209289550781e-07
+##$ISA_use_std=No
+##$ISA_chi_sq=1.35660094543919
+##$ISA_chisq_scale=1
+##$ISA_use_art_scale=Yes
+##$ISA_art_scale=0
+##$ISA_orig_dataset=( 256 )
+</opt/PV6.0.1/data/mri/20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_1_1_334/12/pdata/1>
+##$ISA_debug=No
+##END=
+$$ File finished by PARX at 2025-06-10 06:41:28.148 +0800

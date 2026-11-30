@@ -1,0 +1,14 @@
+Exp1 1_Localizer 
+Exp2 T2_TurboRARE_Sag 
+Exp3 T2W_TurboRARE_axial 
+Exp5 T2_TurboRARE_shim
+Exp7 T2_TurboRARE_shim
+Exp6 T2_TurboRARE_shim 
+Exp8 T2_TurboRARE_HighResolution 
+Exp9 CWCEST_0.6uT_64 
+Exp10 CWCEST_1.0uT_64 
+Exp11 CWCEST_2.0uT_64 
+Exp12 T1map_RARE_64 
+Exp13 T2map_MSME_64 
+Exp14 B1Map_RARE_60deg 
+Exp15 B1Map_RARE_120deg 

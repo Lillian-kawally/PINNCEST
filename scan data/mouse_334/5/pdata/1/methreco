@@ -1,0 +1,14 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-06-10 05:28:21.105 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_1_1_334/5/pdata/1/methreco
+$$ process /opt/PV6.0.1/prog/mod/pipe
+##$RecoMethMode=FieldMap
+##$MapSnr=5
+$$ @vis= RecoMethMode MapSnr MethRecoPars ShimCalibReportGroup
+$$ @vis= MethodRecoGroup
+##END=
+$$ File finished by PARX at 2025-06-10 05:28:21.105 +0800

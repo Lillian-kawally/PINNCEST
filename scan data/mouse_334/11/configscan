@@ -1,0 +1,113 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-06-10 06:19:18.695 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_1_1_334/11/configscan
+$$ process /opt/PV6.0.1/prog/bin/parxserver
+##$CONFIG_SCAN_version=1
+##$CONFIG_SCAN_coil_configuration=( 65 )
+<2.16.756.5.5.100.8323328.163273.1522065010.244>
+##$CONFIG_SCAN_coil_table=( 10240 )
+<$Bis,1,20180327,2048,COILTABLE,1#$Name,RF RES 128 1H 064/023 QSN TR (BMRIDE 
+T155959/0014)#$Id,1.0,2.16.756.5.5.100.8323328.163273.1522065010.244,,
+8cf6#$PMap,1.0,1,RF RES 128 1H 064/023 QSN TR,BMRIDE,T155959,0014,H,TX/RX 
+1H/19F (1)#$PCAuxInfo,1.0,1,1,,PreampProbe,0,PreampProbe,0,,,#$PCAuxInfo,1.0,
+1,2,,PreampProbe,1,PreampProbe,1,,,#$EndBis, DC, 6A#>
+##$CONFIG_SCAN_coils=( 1, 10240 )
+<$Bis,1,20180214,2048,PICS,1#$Prd,T155959,0014,00 00,0,BMRIDE,20180214#$Nam,
+RF RES 128 1H 064/023 QSN TR#$PComp,1.0,MRI,,128#$PType,1.0,MRI#$PACoi,1.0,
+2#$PMRI,1.0,Volume,1,1,,SN#$PChan,2.0,1,1H,,,5,200,1,0.5,5,T/R/C,FALSE#$PCoil,
+2.0,1,27,1,1#$PCoil,2.0,2,27,1,1#$PCConn,2.0,1,2,1,rx1,1,rx1,,,,,,,,
+0.007#$PCConn,2.0,2,1,1,rx2,1,rx2,,,,,,,,0.007#$EndBis,B2,36#>
+##$CONFIG_SCAN_operation_mode=( <$Bis,1,20240528,2048,ROUTING,1#$Name,[1H] 
+TX/RX Volume#$OpMode,1.0,D/A,
+2.16.756.5.5.100.8323328.163273.1522065010.244#$TxCoil,1.0,1,RF RES 128 1H 
+064/023 QSN TR,BMRIDE,T155959,0014,1#$RxCoil,1.0,1,RF RES 128 1H 064/023 QSN 
+TR,BMRIDE,T155959,0014,1#$NUC,1.0,1H,,,,,,,#$FCUCHAN,1.0,1,0,0,0,0,0,0,0,
+0#$RSEL,1.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0#$SWIBOX,1.0,1,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0#$PRECHAN,1.0,0,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,
+-1#$RECCHAN,1.0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0#$RECSEL,1.0,1,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0#$RECPRE,1.0,0,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1#$HPMOD,1.0,
+1,0,0,0,0,0,0#$EndBis,3E,C5#> , <[1H] TX/RX Volume> )
+$$ @vis= CONFIG_SCAN_version CONFIG_SCAN_operation_mode
+##$ROUTING_VERSION=20070901
+##$FCUCHAN=( 10 )
+0 1 0 0 0 0 0 0 0 0
+##$RSEL=( 16 )
+0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$SWIBOX=( 20 )
+0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$POWMOD=HIGH
+##$HPMOD=( 8 )
+0 1 0 0 0 0 0 0
+##$PRECHAN=( 16 )
+-1 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+##$RECCHAN=( 16 )
+0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$RECSEL=( 16 )
+0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$RECPRE=( 16 )
+-1 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+##$NLOGCH=2
+##$SELREC=( 10 )
+0 0 0 0 0 0 0 0 0 0
+##$AdjConfigurationMode=( <MRI_Default> , <MRI Default> )
+##$AdjKnownList=( 9 )
+((EMPTY, <NO_ADJUSTMENT>, <>, <>, <>, <>, <>, on_demand, <>, 
+HANDLE_ACQUISITION), No, No) ((SHIM, <SHIM_Study>, <Study Shim>, <Iterative 
+shimming ...>, <ADJ_SHIM>, <PVM_StudyShim>, <>, per_study, <>, 
+HANDLE_ACQUISITION), Yes, No) ((FREQ, <FREQ_Standard>, <Basic Frequency>, 
+<Setting Reference Frequency ...>, <ADJ_SF>, <PVM_FrqAdj1H,PVM_FrqAdj1HPpm,
+PVM_NucleiPpmRef>, <>, per_study, <>, HANDLE_ACQUISITION), Yes, No) ((TRANSM, 
+<TRANSM_Standard>, <Reference Power>, <Setting TX Reference Power ...>, 
+<ADJ_REFG>, <PVM_StudyRefAtt>, <>, per_study, <>, HANDLE_ACQUISITION), Yes, 
+No) ((RCVR, <RCVR_Standard>, <Receiver Gain>, <Setting Receiver Gain ...>, 
+<#METHOD#>, <RG>, <>, per_scan, <>, HANDLE_ACQUISITION), No, No) ((WOBBLE, 
+<WOBBLE_Standard>, <Wobble Adj.>, <Tuning & matching the coil ...>, 
+<ADJ_WOBBLE>, <>, <>, per_study, <>, HANDLE_ACQUISITION), Yes, Yes) 
+((OTHERADJ, <B0Map_Standard>, <B0 Map>, <Measuring B0 map ...>, <ADJ_B0MAP>, 
+<PVM_StudyB0Map>, <>, per_study, <>, HANDLE_ACQUISITION), No, Yes) ((SHIM, 
+<SHIM_Scan>, <Scan Shim>, <Calculating shims ...>, <ADJ_SHIM>, <>, <>, 
+per_scan, <>, HANDLE_ACQUISITION), No, No) ((OTHERADJ, <BASIC_Shim>, <Setting 
+Startup Shim>, <Initializes a proper shim condition>, <ADJ_BASIC_shim>, <>, <>
+, per_study, <>, HANDLE_ACQUISITION), Yes, No)
+##$AdjPerStudyOrder=( 4 )
+OTHERADJ FREQ SHIM TRANSM
+##$AdjPerScanOrder=( 2 )
+(SHIM, Yes, <SHIM_Scan>) (RCVR, No, <RCVR_Standard>)
+$$ @vis= CONFIG_SCAN_COIL_GROUP ROUTING_GROUP AdjKnownList AdjPerStudyOrder
+##$AdjListPerScan=( 1 )
+(EMPTY, <SHIM_Scan>, <Scan Shim>, <Calculating shims ...>, <ADJ_SHIM>, <>, <>,
+ per_scan, <>, HANDLE_ACQUISITION)
+##$AdjListOnDemand=( 2 )
+(WOBBLE, <WOBBLE_Standard>, <Wobble Adj.>, <Tuning & matching the coil ...>, 
+<ADJ_WOBBLE>, <>, <>, per_study, <>, HANDLE_ACQUISITION) (OTHERADJ, 
+<B0Map_Standard>, <B0 Map>, <Measuring B0 map ...>, <ADJ_B0MAP>, 
+<PVM_StudyB0Map>, <>, per_study, <>, HANDLE_ACQUISITION)
+##$CONFIG_SCAN_gradient_system=( 10240 )
+<$Bis,1,20150617,2048,GRADSYS,1#$Production,W149640,0008,00,02,BFR,
+20170906#$Name,B-GA105S HP GRAD SYSTEM BC30/18CF#$GradSystem,1.0,35,S105,0,,
+1#$GradTempSensor,1.0,1,PT100,60#$GradTempSensor,1.0,2,PT100,
+60#$GradTempSensor,1.0,3,PT100,60#$GradTempSensor,1.0,4,PT100,
+60#$GradTempSensor,1.0,5,PT100,75#$GradTempSensor,1.0,6,PT100,75#$GradCoil,
+1.0,X,S,1380,0.200,,350,300,1945#$GradCoil,1.0,Y,S,1380,0.155,,350,300,
+1500#$GradCoil,1.0,Z,S,1375,0.110,,350,300,1070#$EndBis,10,03#>
+##$CONFIG_SCAN_shim_system=( 10240 )
+<$Bis,1,20150617,2048,SHIMSYS,1#$Production,W149640,0008,00,02,BFR,
+20170906#$Name,B-GA105S HP GRAD SYSTEM BC30/18CF#$ShimSystem,1.0,35,S105,6,,
+#$ShimTempSensor,1.0,1,PTC,#$ShimCoil,1.0,1,3.1,120,10,#$ShimCoil,1.0,2,2.6,
+120,10,#$ShimCoil,1.0,3,2.6,120,10,#$ShimCoil,1.0,4,2.95,120,10,#$ShimCoil,
+1.0,5,2.95,120,10,#$ShimCoil,1.0,6,2.9,120,10,#$ShimFunction,1.0,1,Z2,2,
+730#$ShimFunction,1.0,2,ZX,2,270#$ShimFunction,1.0,3,ZY,2,270#$ShimFunction,
+1.0,4,2XY,2,160#$ShimFunction,1.0,5,X2-Y2,2,160#$ShimFunction,1.0,6,Z3,3,
+70#$ShimMatrix,1.0,1,1,1.0#$ShimMatrix,1.0,2,2,1.0#$ShimMatrix,1.0,3,3,
+1.0#$ShimMatrix,1.0,4,4,1.0#$ShimMatrix,1.0,5,5,1.0#$ShimMatrix,1.0,6,6,
+1.0#$EndBis,73,D1#>
+##$ACQ_status=( 32 )
+<S105>
+$$ @vis= AdjPerScanOrder AdjListPerScan AdjListOnDemand ADJUSTMENT_GROUP
+$$ @vis= ACQ_status CONFIG_SCAN
+##END=
+$$ File finished by PARX at 2025-06-10 06:19:18.695 +0800

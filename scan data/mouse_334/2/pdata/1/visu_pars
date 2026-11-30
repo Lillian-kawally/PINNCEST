@@ -1,0 +1,193 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-06-10 05:22:29.752 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_1_1_334/2/pdata/1/visu_pars
+$$ process /opt/PV6.0.1/prog/bin/parxserver
+##$VisuVersion=3
+##$VisuUid=( 65 )
+<2.16.756.5.5.100.8323328.14285.1749504149.1>
+##$VisuCreator=( 65 )
+<ParaVision>
+##$VisuCreatorVersion=( 65 )
+<6.0.1>
+##$VisuCreationDate=<2025-06-10T05:22:29,751+0800>
+##$VisuInstanceModality=( 65 )
+<MR>
+$$ @vis= VisuVersion VisuUid VisuCreator VisuCreatorVersion VisuCreationDate
+##$VisuCoreFrameCount=7
+##$VisuCoreDim=2
+##$VisuCoreSize=( 2 )
+128 128
+$$ @vis= VisuInstanceModality VisuInstance VisuCoreFrameCount VisuCoreDim
+##$VisuCoreDimDesc=( 2 )
+spatial spatial
+##$VisuCoreExtent=( 2 )
+16 16
+##$VisuCoreFrameThickness=( 1 )
+1.5
+##$VisuCoreUnits=( 2, 65 )
+<mm> <mm>
+$$ @vis= VisuCoreSize VisuCoreDimDesc VisuCoreExtent VisuCoreFrameThickness
+##$VisuCoreOrientation=( 7, 9 )
+0.104412395360403 0.994534087749187 0 0 0 -1 -0.994534087749187 
+0.104412395360403 0 0.104412395360403 0.994534087749187 0 0 0 -1 
+-0.994534087749187 0.104412395360403 0 0.104412395360403 0.994534087749187 0 
+0 0 -1 -0.994534087749187 0.104412395360403 0 0.104412395360403 
+0.994534087749187 0 0 0 -1 -0.994534087749187 0.104412395360403 0 
+0.104412395360403 0.994534087749187 0 0 0 -1 -0.994534087749187 
+0.104412395360403 0 0.104412395360403 0.994534087749187 0 0 0 -1 
+-0.994534087749187 0.104412395360403 0 0.104412395360403 0.994534087749187 0 
+0 0 -1 -0.994534087749187 0.104412395360403 0
+##$VisuCorePosition=( 7, 3 )
+4.82936423198812 -1.55911848111527 7.731458 3.33756310036434 
+-1.40249988807467 7.731458 1.84576196874056 -1.24588129503407 7.731458 
+0.353960837116782 -1.08926270199346 7.731458 -1.137840294507 
+-0.932644108952857 7.731458 -2.62964142613078 -0.776025515912252 7.731458 
+-4.12144255775456 -0.619406922871648 7.731458
+##$VisuCoreDataMin=( 7 )
+6.93242716084362 5.73565873786931 6.68997951146503 9.1837324377117 
+6.37419515255429 6.87463788115556 10.2382665985575
+##$VisuCoreDataMax=( 7 )
+32766.5 20307.1422002118 16175.8110029327 28381.4626949836 18268.6837980219 
+20836.5127201854 25896.3979195096
+$$ @vis= VisuCoreUnits VisuCoreOrientation VisuCorePosition VisuCoreDataMin
+##$VisuCoreDataOffs=( 7 )
+0 0 0 0 0 0 0
+##$VisuCoreDataSlope=( 7 )
+0.00367138771631639 0.00367138771631639 0.00367138771631639 
+0.00367138771631639 0.00367138771631639 0.00367138771631639 
+0.00367138771631639
+##$VisuCoreFrameType=( 1 )
+MAGNITUDE_IMAGE
+##$VisuCoreSlicePacksDef=(0, 1)
+$$ @vis= VisuCoreDataMax VisuCoreDataOffs VisuCoreDataSlope VisuCoreFrameType
+##$VisuCoreSlicePacksSlices=( 1 )
+(0, 7)
+##$VisuCoreSlicePacksSliceDist=( 1 )
+1.5
+$$ @vis= VisuCoreSlicePacksDef VisuCoreSlicePacksSlices
+##$VisuCoreWordType=_16BIT_SGN_INT
+##$VisuCoreByteOrder=littleEndian
+$$ @vis= VisuCoreSlicePacksSliceDist VisuCore VisuCoreWordType
+##$VisuFGOrderDescDim=1
+##$VisuFGOrderDesc=( 1 )
+(7, <FG_SLICE>, <>, 0, 2)
+##$VisuGroupDepVals=( 2 )
+(<VisuCoreOrientation>, 0) (<VisuCorePosition>, 0)
+$$ @vis= VisuCoreByteOrder VisuPixel VisuFGOrderDescDim VisuFGOrderDesc
+##$VisuSubjectName=( 65 )
+<Mice>
+##$VisuSubjectId=( 65 )
+<ZHANG Hao_Mice>
+##$VisuSubjectUid=( 65 )
+<2.16.756.5.5.100.8323328.86207.1717591873.46>
+$$ @vis= VisuGroupDepVals VisuFrameOrderDesc VisuSubjectName VisuSubjectId
+##$VisuSubjectInstanceCreationDate=(1717591873, 381, 480)
+##$VisuSubjectBirthDate=( 9 )
+<20250610>
+##$VisuSubjectSex=UNDEFINED
+$$ @vis= VisuSubjectUid VisuSubjectInstanceCreationDate VisuSubjectBirthDate
+##$VisuSubjectType=Other
+##$VisuStudyUid=( 65 )
+<2.16.756.5.5.100.8323328.114361.1749503957.26374>
+##$VisuStudyDate=<2025-06-10T05:19:17,507+0800>
+$$ @vis= VisuSubjectSex VisuSubjectType VisuSubject VisuStudyUid
+##$VisuStudyId=( 65 )
+<SCID_2nd_Day 24_1>
+##$VisuStudyNumber=334
+##$VisuSubjectWeight=0.001
+##$VisuStudyReferringPhysician=( 65 )
+<Tian>
+$$ @vis= VisuStudyDate VisuStudyId VisuStudyNumber VisuSubjectWeight
+##$VisuStudyDescription=( 2048 )
+<\
+Day16 post treatment>
+##$VisuExperimentNumber=2
+$$ @vis= VisuStudyReferringPhysician VisuStudyDescription VisuStudy
+##$VisuProcessingNumber=1
+##$VisuSeriesDate=<2025-06-10T05:22:29,751+0800>
+##$VisuSubjectPosition=Head_Supine
+$$ @vis= VisuExperimentNumber VisuProcessingNumber VisuSeriesDate
+##$VisuSeriesTypeId=( 65 )
+<ACQ_BRUKER_PVM>
+##$VisuSeriesComment=( 65 )
+<T2_TurboRARE_Sag>
+$$ @vis= VisuSubjectPosition VisuSeriesTypeId VisuSeriesComment VisuSeries
+##$VisuManufacturer=( 65 )
+<Bruker BioSpin MRI GmbH>
+##$VisuAcqSoftwareVersion=( 65 )
+<6.0.1>
+$$ @vis= VisuCoilReceive VisuCoilTransmit VisuContrastAgent VisuManufacturer
+##$VisuInstitution=( 65 )
+<CityU>
+##$VisuStation=( 65 )
+<BioSpec 3T>
+##$VisuSystemOrderNumber=( 65 )
+<10264177>
+$$ @vis= VisuAcqSoftwareVersion VisuInstitution VisuStation
+##$VisuAcqDate=<2025-06-10T05:21:48,082+0800>
+##$VisuAcqEchoTrainLength=10
+$$ @vis= VisuSystemOrderNumber VisuEquipment VisuAcqDate
+##$VisuAcqSequenceName=( 40 )
+<Bruker:RARE>
+##$VisuAcqNumberOfAverages=2
+##$VisuAcqImagingFrequency=127.63111423076
+$$ @vis= VisuAcqEchoTrainLength VisuAcqSequenceName VisuAcqNumberOfAverages
+##$VisuAcqImagedNucleus=( 8 )
+<1H>
+##$VisuAcqRepetitionTime=( 1 )
+2000
+##$VisuAcqPhaseEncSteps=90
+$$ @vis= VisuAcqImagingFrequency VisuAcqImagedNucleus VisuAcqRepetitionTime
+##$VisuAcqPixelBandwidth=113.553779069767
+##$VisuAcqFlipAngle=90
+##$VisuAcqSize=( 2 )
+90 96
+$$ @vis= VisuAcqPhaseEncSteps VisuAcqPixelBandwidth VisuAcqFlipAngle
+##$VisuAcqImageSizeAccellerated=Yes
+##$VisuAcqGradEncoding=( 2 )
+phase_enc read_enc
+##$VisuAcqEchoTime=( 1 )
+65
+$$ @vis= VisuAcqSize VisuAcqImageSizeAccellerated VisuAcqGradEncoding
+##$VisuAcquisitionProtocol=( 65 )
+<T2_TurboRARE>
+##$VisuAcqScanTime=36000
+##$VisuAcqAntiAlias=( 2 )
+1 1
+$$ @vis= VisuAcqEchoTime VisuAcquisitionProtocol VisuAcqScanTime
+##$VisuAcqEchoSequenceType=Both
+##$VisuAcqSpinsVelocityEncoded=No
+##$VisuAcqHasTimeOfFlightContrast=No
+$$ @vis= VisuAcqAntiAlias VisuAcqEchoSequenceType VisuAcqSpinsVelocityEncoded
+##$VisuAcqIsEpiSequence=No
+##$VisuAcqSpectralSuppression=FatSuppression
+$$ @vis= VisuAcqHasTimeOfFlightContrast VisuAcqIsEpiSequence
+##$VisuAcqKSpaceTraversal=RectilinearTraversal
+##$VisuAcqEncodingOrder=( 2 )
+LinearEncoding LinearEncoding
+$$ @vis= VisuAcqSpectralSuppression VisuAcqKSpaceTraversal
+##$VisuAcqKSpaceTrajectoryCnt=1
+##$VisuAcqKSpaceFiltering=( 2 )
+NO_WDW NO_WDW
+$$ @vis= VisuAcqEncodingOrder VisuAcqKSpaceTrajectoryCnt
+##$VisuAcqFlowCompensation=FlowNone
+##$VisuAcqSpoiling=GradientSpoiled
+##$VisuAcqPartialFourier=( 2 )
+1 1
+$$ @vis= VisuAcqKSpaceFiltering VisuAcqFlowCompensation VisuAcqSpoiling
+##$VisuAcqParallelReductionFactor=( 2 )
+1 1
+##$VisuAcqMagnetizationTransfer=No
+$$ @vis= VisuAcqPartialFourier VisuAcqParallelReductionFactor
+##$VisuAcqBloodSignalNulling=No
+##$VisuCardiacSynchUsed=No
+$$ @vis= VisuAcqMagnetizationTransfer VisuAcqBloodSignalNulling
+##$VisuRespSynchUsed=No
+$$ @vis= VisuCardiacSynchUsed VisuRespSynchUsed VisuAcquisition VisuMpi
+$$ @vis= VisuDepricated Visu
+##END=
+$$ File finished by PARX at 2025-06-10 05:22:29.753 +0800

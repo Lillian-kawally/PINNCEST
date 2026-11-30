@@ -1,0 +1,450 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-06-10 06:02:04.708 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_1_1_334/9/method
+$$ process /opt/PV6.0.1/prog/mod/acq_out
+##$Method=<User:cestRARE>
+##$PVM_EchoTime=7.04336342012667
+##$EffectiveTE=( 1 )
+7.04336342012667
+##$PVM_RareFactor=64
+##$PVM_RepetitionTime=5000
+##$PVM_NAverages=2
+$$ @vis= Method PVM_EchoTime EffectiveTE PVM_RareFactor PVM_RepetitionTime
+##$PVM_NRepetitions=101
+##$PVM_NEchoImages=1
+##$PVM_ScanTimeStr=( 16 )
+<0h16m50s0ms>
+##$PVM_ScanTime=1010000
+##$PVM_DeriveGains=Yes
+$$ @vis= PVM_NAverages PVM_NRepetitions PVM_NEchoImages PVM_ScanTimeStr
+##$ExcPulse1Enum=<Calculated>
+##$ExcPulse1=(2.1, 2000, 90, Yes, 3, 4200, 0.236151639875348, 
+0.200434548747244, 0, 50, 0.0617234303782886, <$ExcPulse1Shape>)
+##$ExcPulse1Ampl=(0.0617234303782886, 1.75675027221129, 12.0954994532824)
+##$RefPulse1Enum=<Calculated>
+##$RefPulse1=(1.7, 2000, 180, Yes, 3, 3400, 0.160330341052973, 
+0.147821641310719, 1, 0, 0.738493076423714, <$RefPulse1Shape>)
+##$RefPulse1Ampl=(0.738493076423714, 6.07656595629355, 1.31653571963502)
+$$ @vis= PVM_DeriveGains ExcPulse1Enum ExcPulse1 RefPulse1Enum RefPulse1
+##$PVM_GradCalConst=20481.4
+##$PVM_Nucleus1Enum=<1H>
+##$PVM_Nucleus1=( 8 )
+<1H>
+##$PVM_RefPowMod1=AutoAdj
+$$ @vis= RF_Pulses PVM_GradCalConst PVM_Nucleus1Enum PVM_Nucleus1
+##$PVM_RefPowCh1=0.0151799581977065
+##$PVM_RefPowStat1=( 1024 )
+<Study: Adj by AdjRefG (protocol ADJ_REFG)>
+##$PVM_Nucleus2Enum=<1H>
+##$PVM_Nucleus3Enum=<1H>
+##$PVM_Nucleus4Enum=<1H>
+##$PVM_Nucleus5Enum=<1H>
+##$PVM_Nucleus6Enum=<1H>
+##$PVM_Nucleus7Enum=<1H>
+##$PVM_Nucleus8Enum=<1H>
+##$PVM_FrqRef=( 8 )
+127.630845390151 0 0 0 0 0 0 0
+##$PVM_FrqWorkOffset=( 8 )
+0 0 0 0 0 0 0 0
+$$ @vis= PVM_RefPowMod1 PVM_RefPowCh1 PVM_RefPowStat1 PVM_FrqRef
+##$PVM_FrqWork=( 8 )
+127.630845390151 0 0 0 0 0 0 0
+##$PVM_FrqRefPpm=( 8 )
+4.7 0 0 0 0 0 0 0
+##$PVM_FrqWorkOffsetPpm=( 8 )
+0 0 0 0 0 0 0 0
+##$PVM_FrqWorkPpm=( 8 )
+4.7 0 0 0 0 0 0 0
+$$ @vis= PVM_FrqWorkOffset PVM_FrqWork PVM_FrqRefPpm PVM_FrqWorkOffsetPpm
+##$PVM_NucleiPpmWork=( 20 )
+(<1H>, 4.7) (<none>, 0) (<none>, 0) (<none>, 0) (<none>, 0) (<none>, 0) 
+(<none>, 0) (<none>, 0) (<none>, 0) (<none>, 0) (<none>, 0) (<none>, 0) 
+(<none>, 0) (<none>, 0) (<none>, 0) (<none>, 0) (<none>, 0) (<none>, 0) 
+(<none>, 0) (<none>, 0)
+##$PVM_SpatDimEnum=<2D>
+##$PVM_IsotropicFovRes=Isot_None
+$$ @vis= PVM_FrqWorkPpm PVM_NucleiPpmWork Nuclei PVM_SpatDimEnum
+##$PVM_Matrix=( 2 )
+64 64
+##$PVM_MinMatrix=( 2 )
+32 32
+##$PVM_MaxMatrix=( 2 )
+2048 2048
+##$PVM_DefMatrix=( 3 )
+256 256 64
+$$ @vis= PVM_IsotropicFovRes PVM_Matrix PVM_MinMatrix PVM_MaxMatrix
+##$PVM_AntiAlias=( 2 )
+1 1
+##$PVM_MaxAntiAlias=( 2 )
+2 8
+##$PVM_EncSpectroscopy=No
+##$PVM_EncUseMultiRec=No
+$$ @vis= PVM_DefMatrix PVM_AntiAlias PVM_MaxAntiAlias PVM_EncSpectroscopy
+##$PVM_EncActReceivers=( 1 )
+On
+##$PVM_EncZf=( 2 )
+1 1
+##$PVM_EncPft=( 2 )
+1 1
+##$PVM_EncPftOverscans=( 2 )
+32 32
+##$PVM_EncPpi=( 2 )
+1 1
+##$PVM_EncPpiRefLines=( 2 )
+0 0
+##$PVM_EncOrder=( 2 )
+LINEAR_ENC CENTRIC_ENC
+$$ @vis= PVM_EncUseMultiRec PVM_EncZf PVM_EncPft PVM_EncPftOverscans
+##$PVM_EncStart=( 2 )
+0 0
+##$PVM_EncNReceivers=1
+##$PVM_EncAvailReceivers=1
+##$PVM_EncChanScaling=( 1 )
+1
+$$ @vis= PVM_EncOrder PVM_EncStart PVM_EncNReceivers PVM_EncAvailReceivers
+##$PVM_EncMatrix=( 2 )
+64 64
+##$PVM_EncTotalAccel=1
+##$PVM_EncSteps1=( 64 )
+0 -1 1 -2 2 -3 3 -4 4 -5 5 -6 6 -7 7 -8 8 -9 9 -10 10 -11 11 -12 12 -13 13 
+-14 14 -15 15 -16 16 -17 17 -18 18 -19 19 -20 20 -21 21 -22 22 -23 23 -24 24 
+-25 25 -26 26 -27 27 -28 28 -29 29 -30 30 -31 31 -32
+##$PVM_EncSteps2=( 1 )
+0
+##$PVM_EncCentralStep1=1
+$$ @vis= PVM_EncChanScaling PVM_EncMatrix PVM_EncTotalAccel PVM_EncSteps1
+##$PVM_EncValues1=( 64 )
+0 -0.03125 0.03125 -0.0625 0.0625 -0.09375 0.09375 -0.125 0.125 -0.15625 
+0.15625 -0.1875 0.1875 -0.21875 0.21875 -0.25 0.25 -0.28125 0.28125 -0.3125 
+0.3125 -0.34375 0.34375 -0.375 0.375 -0.40625 0.40625 -0.4375 0.4375 -0.46875 
+0.46875 -0.5 0.5 -0.53125 0.53125 -0.5625 0.5625 -0.59375 0.59375 -0.625 
+0.625 -0.65625 0.65625 -0.6875 0.6875 -0.71875 0.71875 -0.75 0.75 -0.78125 
+0.78125 -0.8125 0.8125 -0.84375 0.84375 -0.875 0.875 -0.90625 0.90625 -0.9375 
+0.9375 -0.96875 0.96875 -1
+##$PVM_EffSWh=14097.7443609023
+$$ @vis= PVM_EncCentralStep1 PVM_EncValues1 Encoding_Output Encoding
+##$EncGradDur=0.171315043396668
+##$PVM_AcquisitionTime=4.53973333333333
+##$ReadDephDur=1.39118171006333
+##$PVM_MinEchoTime=6.97483740276801
+$$ @vis= PVM_EffSWh EncGradDur PVM_AcquisitionTime ReadDephDur
+##$RepetitionSpoiler=(Yes, 4, 0.6025, 21.6098643952646)
+##$PVM_DigAutSet=Yes
+##$PVM_DigQuad=Yes
+##$PVM_DigFilter=<Digital_Smooth>
+$$ @vis= PVM_MinEchoTime RepetitionSpoiler PVM_DigAutSet PVM_DigQuad
+##$PVM_DigRes=22
+##$PVM_DigDw=0.0709333333333333
+##$PVM_DigSw=14097.7443609023
+##$PVM_DigNp=64
+##$PVM_DigShift=20
+##$PVM_DigShiftDbl=20
+$$ @vis= PVM_DigFilter PVM_DigRes PVM_DigDw PVM_DigSw PVM_DigNp PVM_DigShift
+##$PVM_DigGroupDel=1.41866666666667
+##$PVM_DigDur=4.53973333333333
+##$PVM_DigEndDelMin=-8.88178419700125e-16
+##$PVM_DigEndDelOpt=0.0159999999999993
+$$ @vis= PVM_DigShiftDbl PVM_DigGroupDel PVM_DigDur PVM_DigEndDelMin
+##$EchoSpoilingAuto=Yes
+##$EchoSpoilingSlice=1
+##$EchoSpoilingSliceEff=0.779499999999965
+$$ @vis= PVM_DigEndDelOpt DigitizerPars EchoSpoilingAuto EchoSpoilingSlice
+##$EchoSpoilingRead=0.25
+##$EchoSpoilingReadEff=0.25
+$$ @vis= EchoSpoilingSliceEff EchoSpoilingRead EchoSpoilingReadEff
+##$PVM_Isotropic=Isotropic_None
+##$PVM_Fov=( 2 )
+20 20
+##$PVM_FovCm=( 2 )
+2 2
+##$PVM_SpatResol=( 2 )
+0.3125 0.3125
+##$PVM_SliceThick=1.5
+##$PVM_ObjOrderScheme=Interlaced
+$$ @vis= Sequence_Details PVM_Isotropic PVM_Fov PVM_SpatResol PVM_SliceThick
+##$PVM_ObjOrderList=( 1 )
+0
+##$PVM_NSPacks=1
+##$PVM_SPackArrNSlices=( 1 )
+1
+##$PVM_MajSliceOri=No
+$$ @vis= PVM_ObjOrderScheme PVM_ObjOrderList PVM_NSPacks PVM_SPackArrNSlices
+##$PVM_SPackArrSliceOrient=( 1 )
+axial
+##$PVM_SPackArrReadOrient=( 1 )
+L_R
+##$PVM_SPackArrReadOffset=( 1 )
+-0.0899708494489142
+$$ @vis= PVM_MajSliceOri PVM_SPackArrSliceOrient PVM_SPackArrReadOrient
+##$PVM_SPackArrPhase1Offset=( 1 )
+-6.29696004976958
+##$PVM_SPackArrPhase2Offset=( 1 )
+0
+##$PVM_SPackArrSliceOffset=( 1 )
+0.4377787490325
+$$ @vis= PVM_SPackArrReadOffset PVM_SPackArrPhase1Offset
+##$PVM_SPackArrSliceGapMode=( 1 )
+non_contiguous
+##$PVM_SPackArrSliceGap=( 1 )
+0
+$$ @vis= PVM_SPackArrSliceOffset PVM_SPackArrSliceGapMode
+##$PVM_SPackArrSliceDistance=( 1 )
+1.5
+##$PVM_SPackArrGradOrient=( 1, 3, 3 )
+-0.991978114832593 0.123746628889879 -0.0258106863830555 0.125511358302965 
+0.988478188760491 -0.0846036008791882 0.0150438901258427 -0.0871644548148586 
+-0.996080337717157
+##$PVM_SliceGeo=( 1 )
+(((0.991978114832593 0.123746628889879 0.0258106863830555 -0.125511358302965 
+0.988478188760491 0.0846036008791882 -0.0150438901258427 -0.0871644548148586 
+0.996080337717157, 0.694504999999991 -6.27370000000002 -0.0990048999999545), 
+20 20 1.5, <+R;read> <+P;phase> <+S;slice>, 0), 1, 1, 256, 1.5, 0, No)
+##$PVM_SliceGeoObj=(<BRUKER_SLICEPACKAGE>, GeoCuboidPackId, Standard_GobjShape,
+ <PVM_SliceGeo>, <PVM_ObjOrderList>, 0, <R;read> <P;phase> <S;slice>, Yes, 
+4195848)
+$$ @vis= PVM_SPackArrSliceGap PVM_SPackArrSliceDistance PVM_SliceGeo
+##$PVM_EffPhase0Offset=( 1 )
+-0.0899708494489142
+##$PVM_EffPhase1Offset=( 1 )
+-6.29696004976958
+##$PVM_EffPhase2Offset=( 1 )
+0
+##$PVM_EffSliceOffset=( 1 )
+0.4377787490325
+##$PVM_EffReadOffset=( 1 )
+-0.0899708494489142
+##$PVM_Phase0Offset=( 1 )
+-0.0899708494489142
+##$PVM_Phase1Offset=( 1 )
+-6.29696004976958
+##$PVM_Phase2Offset=( 1 )
+0
+##$PVM_SliceOffset=( 1 )
+0.4377787490325
+##$PVM_ReadOffset=( 1 )
+-0.0899708494489142
+##$PVM_DummyScans=0
+##$PVM_DummyScansDur=0
+$$ @vis= PVM_SliceGeoObj SliceOffsetPars ImageGeometry PVM_DummyScans
+##$PVM_FreqDriftYN=No
+##$PVM_TriggerModule=Off
+##$PVM_TriggerMode=per_PhaseStep
+##$PVM_TriggerDelay=1
+##$PVM_TriggerDur=0.01
+##$PVM_TriggerModuleTime=0
+##$PVM_EvolutionOnOff=Off
+$$ @vis= PVM_DummyScansDur DummyScans_Parameters PVM_TriggerModule
+##$PVM_NEvolutionCycles=2
+##$PVM_EvolutionCycles=1
+##$PVM_EvolutionMode=Constant_Delay
+##$PVM_EvolutionTime=( 2 )
+1 0
+##$PVM_EvolutionDelay=1
+##$PVM_EvolutionModuleTime=0
+##$PVM_SelIrOnOff=Off
+##$PVM_BlBloodOnOff=Off
+##$PVM_FatSupOnOff=Off
+##$PVM_FatSupPulEnum=<Calculated>
+##$PVM_FatSupPul=(9.40157441127845, 446.733686962211, 90, Yes, 3, 4200, 
+0.236151639875348, 0.200434548747244, 0, 50, 0.00307955148143678, 
+<$PVM_FatSupPulShape>)
+##$PVM_FatSupPulAmpl=(0.00307955148143678, 0.392399763088408, 25.1151253133115)
+##$PVM_FatSupBandWidth=446.733686962211
+##$PVM_FatSupSpoil=(Yes, 3, 0.3615, 27.0123304940808)
+##$PVM_FatSupModuleTime=0
+##$PVM_FatSupPerform=No
+##$PVM_FatSupRampTime=0.1
+##$PVM_FatSupAmpEnable=0.025
+##$PVM_FatSupGradWait=0.01
+##$PVM_FatSupFL=( 1 )
+-446.7197731551
+##$PVM_FatSupRfLength=9401.57441127845
+##$PVM_FatSupSpoilDur=0.241
+##$PVM_FatSupSpoilAmp=27.0123304940808
+##$PVM_MagTransOnOff=On
+$$ @vis= PVM_EvolutionOnOff PVM_SelIrOnOff PVM_BlBloodOnOff PVM_FatSupOnOff
+##$PVM_MagTransPulse1Enum=<bp>
+##$PVM_MagTransPulse1=(3000, 0.426666666666667, 27589.143161256, No, 3, 1280, 
+1, 1, 0, 50, 0.000158496425719934, <bp.exc>)
+##$PVM_MagTransPulse1Ampl=(0.000158496425719934, 0.0890214653103211, 
+37.9998052718511)
+##$PVM_MagTransPower=0.600000000000001
+$$ @vis= PVM_MagTransOnOff PVM_MagTransPulse1Enum PVM_MagTransPulse1
+##$PVM_MagTransOffset=0
+##$PVM_MagTransInterDelay=0.01
+##$PVM_MagTransPulsNumb=1
+##$PVM_MagTransSpoil=(Yes, 5, 2, 8.13746456134183)
+$$ @vis= PVM_MagTransPower PVM_MagTransInterDelay PVM_MagTransPulsNumb
+##$PVM_MagTransSpoiler=8.13746456134183
+##$PVM_MagTransModuleTime=3002.3055
+##$PVM_MagTransFL=( 1 )
+0
+##$PVM_MtD0=0.0001205
+##$PVM_MtD1=2.5e-05
+##$PVM_MtD2=1e-05
+##$PVM_MtD3=0.002
+##$PVM_MtP0=3000000
+##$PVM_MtLp0=1
+$$ @vis= PVM_MagTransSpoil PVM_MagTransSpoiler PVM_MagTransModuleTime
+##$PVM_FovSatOnOff=Off
+##$PVM_FovSatPulEnum=<sech>
+##$PVM_FovSatPul=(4.05, 5000, 90, No, 3, 20250, 0.1064278, 0.189614018306272, 
+0, 50, 0.0817053245706025, <sech.exc>)
+##$PVM_FovSatPulAmpl=(0.0817053245706025, 2.0212041531053, 10.8774964045313)
+##$PVM_FovSatNSlices=1
+##$PVM_FovSatThick=( 1 )
+3
+##$PVM_FovSatOffset=( 1 )
+0
+##$PVM_FovSatSpoil=(Yes, 10, 0.8, 20.3436614033546)
+##$PVM_FovSatSpoilDur=0.6795
+##$PVM_FovSatSpoilAmp=20.3436614033546
+##$PVM_FovSatModuleTime=0
+##$PVM_FovSatGrad=( 1, 3 )
+0 0 8.13746456134183
+##$PVM_FovSatRampTime=0.1
+##$PVM_FovSatAmpEnable=0.025
+##$PVM_FovSatGradWait=0.01
+##$PVM_FovSatSliceOri=( 1 )
+axial
+##$PVM_FovSatSliceOriMat=( 1, 9 )
+1 0 0 0 -1 0 0 0 -1
+##$PVM_FovSatSliceVec=( 1, 3 )
+0 0 1
+##$PVM_FovSatSlicePos=( 1, 2 )
+0 0
+##$PVM_FovSatFL=( 1 )
+0
+##$PVM_FovSatRfLength=4050
+##$PVM_FovSatGeoObj=(<>, GeoCuboidPackId, Standard_GobjShape, <>, <>, 0, <> <> 
+<>, No, 0)
+##$PVM_FovSatGeoCub=( 1 )
+(((1 0 0 0 -1 0 0 0 -1, 0 0 0), 50 50 3, <+> <+> <+>, 0), 1, 1, 1, 3, 0, No)
+##$PVM_InFlowSatOnOff=Off
+##$PVM_InFlowSatNSlices=1
+##$PVM_InFlowSatThick=( 1 )
+0.146474362104153
+##$PVM_InFlowSatMinThick=0.146474362104153
+##$PVM_InFlowSatSliceGap=0
+##$PVM_FlowSatGeoObj=(<>, GeoCuboidPackId, Standard_GobjShape, <>, <>, 0, <> <>
+ <>, No, 0)
+##$PVM_FlowSatGeoCub=( 1 )
+(((0 0 0 0 0 0 0 0 0, 0 0 0), 0 0 0.146474362104153, <+> <+> <+>, 0), 1, 1, 1,
+ 0.146474362104153, 0, No)
+##$PVM_FlowSatPulEnum=<Calculated>
+##$PVM_FlowSatPul=(1.4, 3000, 90, Yes, 3, 4200, 0.236151639875348, 
+0.200434548747244, 0, 50, 0.138877718351149, <$PVM_FlowSatPulShape>)
+##$PVM_FlowSatPulAmpl=(0.138877718351149, 2.63512540831693, 8.57367427216873)
+##$PVM_InFlowSatSpoil=(Yes, 5, 3.33333333333333, 50)
+##$PVM_InFlowSatPos=up
+##$PVM_InFlowSatModuleTime=0
+##$PVM_InFlowSatFL=( 1 )
+25827.3716704342
+##$PVM_SfD0=0.0001205
+##$PVM_SfD1=2.5e-05
+##$PVM_SfD2=0.00333333333333333
+##$PVM_SfP0=1400
+##$PVM_SfLp0=1
+##$PVM_TaggingOnOff=Off
+$$ @vis= Magn_Transfer_Parameters PVM_FovSatOnOff PVM_InFlowSatOnOff
+##$PVM_TaggingPulEnum=<bp>
+##$PVM_TaggingPul=(0.2, 6400, 90, No, 3, 1280, 1, 1, 0, 50, 0.379498954942663, 
+<bp.exc>)
+##$PVM_TaggingPulAmpl=(0.379498954942663, 4.35602430515868, 4.2078941571912)
+##$PVM_TaggingMode=SPAMM
+##$PVM_TaggingDir=Tagging_grid
+##$PVM_TaggingDistance=1
+##$PVM_TaggingMinDistance=0.001
+##$PVM_TaggingThick=0.2
+##$PVM_TaggingOffset1=0
+##$PVM_TaggingOffset2=0
+##$PVM_TaggingAngle=0
+##$PVM_TaggingDelay=0.01
+##$PVM_TaggingModuleTime=0
+##$PVM_TaggingInterPulseDelay=1.13699574736102
+##$PVM_TaggingPulseNumber=5
+##$PVM_TaggingPulseElement=0.04
+##$PVM_TaggingGradientStrength=5
+##$PVM_TaggingGridDelay=0.01
+##$PVM_TaggingFL=( 2 )
+0 0
+##$PVM_TaggingD0=1e-05
+##$PVM_TaggingD1=1e-05
+##$PVM_TaggingD2=0.00097649574736102
+##$PVM_TaggingD3=0.000241
+##$PVM_TaggingD4=0.0001205
+##$PVM_TaggingD5=2.5e-05
+##$PVM_TaggingP0=40
+##$PVM_TaggingLp0=4
+##$PVM_TaggingGradAmp1=5
+##$PVM_TaggingGradAmp2=-0
+##$PVM_TaggingGradAmp3=0
+##$PVM_TaggingGradAmp4=5
+##$PVM_TaggingSpoiler=(Yes, 1, 0.3615, 43.2197287905292)
+##$PVM_MotionSupOnOff=Off
+##$PVM_FlipBackOnOff=Off
+##$PVM_MapShimReady=Yes
+$$ @vis= PVM_TaggingOnOff PVM_MotionSupOnOff PVM_FlipBackOnOff Preparation
+##$PVM_MapShimLocShim=No
+##$PVM_MapShimStatus=( 128 )
+<Mapshim ready.>
+##$PVM_MapShimCalcStat=( 256 )
+<Not Calculated.>
+##$PVM_MapShimNSets=1
+##$PVM_MapShimSets=( 1 )
+(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+##$PVM_MapShimNVolumes=1
+$$ @vis= PVM_MapShimReady PVM_MapShimStatus PVM_MapShimNSets PVM_MapShimSets
+##$PVM_MapShimVolShape=Ellipsoid
+##$PVM_StudyB0Map=(</opt/PV6.0.1/data/mri>, 
+<20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_1_1_334>, 7, 1)
+##$PVM_StudyB0MapShimset=(0, 3066, -2136, 0, 0, 24, -2176, -126, 42, 490, 2283,
+ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+ 0, 0)
+##$PVM_ReqShimEnum=Current_Shim
+$$ @vis= PVM_MapShimNVolumes PVM_StudyB0Map PVM_StudyB0MapShimset
+##$PVM_MapShimUseShims=AllShims
+##$PVM_MapShimVolDerive=No
+##$PVM_MapShimVolMargin=( 3 )
+0 0 0
+##$Number_Offsets=101
+##$MT_Offsets_NoM0=( 101 )
+38289 38289 2553 -2553 2297 -2297 2042 -2042 1787 -1787 1532 -1532 1276 -1276 
+1021 -1021 766 -766 740 -740 715 -715 689 -689 664 -664 638 -638 613 -613 587 
+-587 562 -562 542 -542 523 -523 504 -504 485 -485 466 -466 447 -447 428 -428 
+408 -408 389 -389 370 -370 351 -351 332 -332 313 -313 294 -294 274 -274 255 
+-255 236 -236 217 -217 198 -198 179 -179 166 -166 153 -153 140 -140 128 -128 
+115 -115 102 -102 89 -89 77 -77 64 -64 51 -51 38 -38 26 -26 13 -13 0
+##$MTOffsetMode=From_File
+##$MTListFile=( 256 )
+<CEST_SOP_OFFS>
+$$ @vis= PVM_ReqShimEnum MapShim Number_Offsets MT_Offsets_NoM0 MTOffsetMode
+##$Initial_MT_Offset=1024
+##$Final_MT_Offset=1024
+##$Offset_Step_Hz=0
+##$M0Option=NoM0
+##$Number_Offset_Experiments=101
+##$PVM_ppgFreqList1=( 101 )
+38289 38289 2553 -2553 2297 -2297 2042 -2042 1787 -1787 1532 -1532 1276 -1276 
+1021 -1021 766 -766 740 -740 715 -715 689 -689 664 -664 638 -638 613 -613 587 
+-587 562 -562 542 -542 523 -523 504 -504 485 -485 466 -466 447 -447 428 -428 
+408 -408 389 -389 370 -370 351 -351 332 -332 313 -313 294 -294 274 -274 255 
+-255 236 -236 217 -217 198 -198 179 -179 166 -166 153 -153 140 -140 128 -128 
+115 -115 102 -102 89 -89 77 -77 64 -64 51 -51 38 -38 26 -26 13 -13 0
+##$M0Offset=20000
+$$ @vis= MTListFile M0Option Number_Offset_Experiments PVM_ppgFreqList1
+##$PVM_GeoObj=( 1, 65 )
+<PVM_SliceGeoObj>
+##$PVM_ExportHandler=( 3 )
+(<BRUKER_PARIMPORT_SLICEGEO>, <>, <Slice Geometry>) 
+(<BRUKER_PARIMPORT_SLICEORIENT>, <>, <Slice Orientation>) 
+(<BRUKER_PARIMPORT_FOVSAT>, <>, <FOV Saturation>)
+$$ @vis= M0Offset Cest_Parameters MethodClass PVM_GeoObj PVM_ExportHandler
+$$ @vis= StandardMethodGroup
+##END=
+$$ File finished by PARX at 2025-06-10 06:02:04.709 +0800

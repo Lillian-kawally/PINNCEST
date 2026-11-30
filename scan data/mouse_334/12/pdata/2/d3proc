@@ -1,0 +1,36 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-06-10 06:41:28.134 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_1_1_334/12/pdata/2/d3proc
+$$ process /opt/PV6.0.1/prog/mod/xtip
+##$SEQTYPE=slices
+##$DATTYPE=ip_int
+##$IM_SIX=64
+##$IM_SIY=64
+##$IM_SIZ=5
+##$IM_SIT=1
+##$SIM_SIX=64
+##$SIM_SIY=64
+##$SIM_SIZ=5
+##$SIM_SIT=1
+##$SIM_X0=0
+##$SIM_Y0=0
+##$SIM_Z0=0
+##$SIM_T0=0
+##$CEN_SLC=3
+##$THRESH=( 16 )
+60 255 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$D3_DESC=( 128 )
+<Parametric image for T1 saturation recovery produced from 
+/opt/PV6.0.1/data/mri/20250610_051917_ZHANG_Hao_Mice_SCID_2nd_Day_24_>
+##$PR_STA=( 16 )
+2 2 0.150000005960464 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$PR_STP=( 16 )
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 8 32
+$$ @vis= DATTYPE IM_SIX IM_SIY IM_SIZ SIM_SIZ SIM_Z0 THRESH D3_DESC PR_STA
+$$ @vis= PR_STP D3
+##END=
+$$ File finished by PARX at 2025-06-10 06:41:28.135 +0800
