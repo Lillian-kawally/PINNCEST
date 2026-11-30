@@ -1,0 +1,79 @@
+# params_perlman.yaml  --  PERLMAN HIGH-AMIDE ABLATION (mouse brain)
+
+b0: 3.0                      # [ACTIVE] field strength (T)
+b1: [0.6, 1.0, 2.0]          # [ACTIVE] three saturation powers (uT)
+ts: 3.0                      # [ACTIVE] saturation time (s)
+
+# Stratum names and sampling proportions (must sum to 1.0). No phantom stratum.
+strata:
+  names: [phys, broad, zero]
+  probs: [0.80, 0.15, 0.05]
+
+# Scene-coupled nuisance windows, sampled per stratum. Brain tissue only.
+# 'zero' inherits 'phys'.
+nuisance:
+  phys:                      # mouse-brain tissue
+    water_t1: [0.85, 1.30]
+    water_t2: [0.05, 0.10]
+    mt_f:     [0.04, 0.11]
+  broad:                     # wider tissue range for OOD robustness
+    water_t1: [0.70, 1.60]
+    water_t2: [0.03, 0.15]
+    mt_f:     [0.02, 0.13]
+
+# Scene-independent nuisance (scanner / secondary factors), single global window.
+nuisance_global:
+  mt_t2:   [5.0e-6, 4.0e-5]
+  b0shift: [-0.30, 0.30]
+  b1shift: [0.85, 1.05]
+
+water_pool:
+  f: 1.0                     # [ACTIVE]
+  t1rng: [0.70, 1.60]        # [PLACEHOLDER] documentation only
+  t2rng: [0.03, 0.15]        # [PLACEHOLDER]
+
+mt_pool:
+  t1: 1.0                    # [ACTIVE]
+  k: 20.0                    # [ACTIVE]
+  dw: 0.0                    # [ACTIVE]
+  lineshape: SuperLorentzian # [ACTIVE]
+  frng: [0.0, 0.13]          # [PLACEHOLDER]
+  t2rng: [5.0e-6, 4.0e-5]    # [PLACEHOLDER]
+
+cest_pool:
+  Guan:                      # 1.9 ppm; total Arg + Cr guanidinium pool (UNCHANGED)
+    t1: 1.0                  # [ACTIVE]
+    t2: 0.015                # [ACTIVE]
+    dw: 1.9                  # [ACTIVE]
+    frng: [0.0, 170.0]       # [ENVELOPE]
+    krng: [50.0, 500.0]      # [ENVELOPE]
+    f_window:
+      phys:  [50, 133]       # total Guan 0.045-0.12%
+      broad: [0, 170]
+    k_window:
+      phys:  [50, 400]       # Arg ~70 to Cr ~300
+      broad: [50, 500]
+  Amide:                     # 3.5 ppm; PERLMAN HIGH-AMIDE (the only change)
+    t1: 1.0                  # [ACTIVE]
+    t2: 0.008                # [ACTIVE]
+    dw: 3.5                  # [ACTIVE]
+    frng: [0.0, 450.0]       # [ENVELOPE] raised to Perlman upper bound
+    krng: [20.0, 120.0]      # [ENVELOPE]
+    f_window:
+      phys:  [300, 450]      # Perlman AutoCEST GM 0.29% - WM 0.40% (x1110)
+      broad: [50, 450]       # keep low end so Wang-like amide stays in support
+    k_window:
+      phys:  [40, 100]       # Perlman 60-73 Hz
+      broad: [20, 120]
+  Amine:                     # 2.9 ppm; Glu-dominated amine pool (UNCHANGED)
+    t1: 1.0                  # [ACTIVE]
+    t2: 0.015                # [ACTIVE]
+    dw: 2.9                  # [ACTIVE]
+    frng: [0.0, 130.0]       # [ENVELOPE]
+    krng: [1000.0, 3500.0]   # [ENVELOPE]
+    f_window:
+      phys:  [28, 105]       # mouse-brain amine 0.025-0.095%
+      broad: [0, 130]
+    k_window:
+      phys:  [1000, 3000]    # Glu ~1300 (Maguin) upward
+      broad: [1000, 3500]
