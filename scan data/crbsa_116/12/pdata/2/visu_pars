@@ -1,0 +1,124 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-04-13 19:06:59.377 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250413_170207_Huabing_Phantom_Cr_Gln_Conc_pH_12_1_116/12/pdata/2/visu_pars
+$$ process /opt/PV6.0.1/prog/mod/xtip
+##$VisuVersion=3
+##$VisuUid=( 65 )
+<2.16.756.5.5.100.8323328.173773.1744542419.2805>
+##$VisuCreator=( 65 )
+<ParaVision;xtip>
+##$VisuCreatorVersion=( 65 )
+<6.0.1;6.0.1>
+##$VisuCreationDate=<2025-04-13T19:06:59,376+0800>
+$$ @vis= VisuVersion VisuUid VisuCreator VisuCreatorVersion VisuCreationDate
+##$VisuCoreFrameCount=5
+##$VisuCoreDim=2
+##$VisuCoreSize=( 2 )
+64 64
+##$VisuCoreDimDesc=( 2 )
+spatial spatial
+$$ @vis= VisuInstance VisuCoreFrameCount VisuCoreDim VisuCoreSize
+##$VisuCoreExtent=( 2 )
+35 35
+##$VisuCoreFrameThickness=( 1 )
+2
+##$VisuCoreUnits=( 2, 65 )
+<mm> <mm>
+##$VisuCoreOrientation=( 1, 9 )
+1 0 0 0 1 0 0 0 1
+$$ @vis= VisuCoreDimDesc VisuCoreExtent VisuCoreFrameThickness VisuCoreUnits
+##$VisuCorePosition=( 1, 3 )
+-17.5 -17.5 0
+##$VisuCoreDataMin=( 5 )
+3267132 354103 0 0 52694164
+##$VisuCoreDataMax=( 5 )
+1787332352 69392584 1125863296 1056962688 1482265216
+##$VisuCoreDataOffs=( 5 )
+0 0 0 0 0
+$$ @vis= VisuCoreOrientation VisuCorePosition VisuCoreDataMin VisuCoreDataMax
+##$VisuCoreDataSlope=( 5 )
+4.76837158203125e-07 4.76837158203125e-07 3.0517578125e-05 3.0517578125e-05 
+1.49011611938477e-08
+##$VisuCoreDataUnits=( 5, 65 )
+<> <> <ms> <ms> <>
+##$VisuCoreFrameType=( 1 )
+MAGNITUDE_IMAGE
+$$ @vis= VisuCoreDataOffs VisuCoreDataSlope VisuCoreDataUnits
+##$VisuFGElemComment=( 5, 65 )
+<signal intensity> <std dev of signal intensity> <T2 relaxation time> <std 
+dev of T2 relaxation time> <std dev of the fit>
+##$VisuCoreWordType=_32BIT_SGN_INT
+##$VisuCoreByteOrder=littleEndian
+$$ @vis= VisuCoreFrameType VisuFGElemComment VisuCore VisuCoreWordType
+##$VisuFGOrderDescDim=1
+##$VisuFGOrderDesc=( 1 )
+(5, <FG_ISA>, <T2 relaxation: y=A+C*exp(-t/T2)>, 0, 2)
+##$VisuGroupDepVals=( 2 )
+(<VisuCoreDataUnits>, 0) (<VisuFGElemComment>, 0)
+$$ @vis= VisuCoreByteOrder VisuPixel VisuFGOrderDescDim VisuFGOrderDesc
+##$VisuSubjectName=( 65 )
+<Phantom>
+##$VisuSubjectId=( 65 )
+<Huabing Phantom>
+##$VisuSubjectUid=( 65 )
+<2.16.756.5.5.100.8323328.159259.1719921400.3239>
+$$ @vis= VisuGroupDepVals VisuFrameOrderDesc VisuSubjectName VisuSubjectId
+##$VisuSubjectInstanceCreationDate=(1719921400, 790, 480)
+##$VisuSubjectBirthDate=( 9 )
+<20250412>
+##$VisuSubjectSex=UNDEFINED
+$$ @vis= VisuSubjectUid VisuSubjectInstanceCreationDate VisuSubjectBirthDate
+##$VisuSubjectType=Other
+##$VisuStudyUid=( 65 )
+<2.16.756.5.5.100.8323328.173088.1744534927.49116>
+##$VisuStudyDate=<2025-04-13T17:02:07,015+0800>
+$$ @vis= VisuSubjectSex VisuSubjectType VisuSubject VisuStudyUid
+##$VisuStudyId=( 65 )
+<Cr_Gln_Conc_pH_12>
+##$VisuStudyNumber=116
+##$VisuSubjectWeight=0.001
+##$VisuStudyReferringPhysician=( 65 )
+<huabing>
+$$ @vis= VisuStudyDate VisuStudyId VisuStudyNumber VisuSubjectWeight
+##$VisuStudyDescription=( 2048 )
+<\
+Room temperature\
+in water\
+Cr in BSA, 6 tubes:\
+- 50 mM, pH 7....>
+##$VisuExperimentNumber=12
+$$ @vis= VisuStudyReferringPhysician VisuStudyDescription VisuStudy
+##$VisuProcessingNumber=2
+##$VisuSeriesDate=<2025-04-13T19:06:59,376+0800>
+##$VisuSubjectPosition=Head_Supine
+$$ @vis= VisuExperimentNumber VisuProcessingNumber VisuSeriesDate
+##$VisuSeriesTypeId=( 65 )
+<DERIVED_ISA>
+##$VisuSeriesComment=( 65 )
+<Parametric image for T2 relaxation: y=A+C*exp(-t/T2) produced fr>
+##$VisuSeriesReferenceUid=( 65 )
+<2.16.756.5.5.100.8323328.27873.1744542415.1>
+$$ @vis= VisuSubjectPosition VisuSeriesTypeId VisuSeriesComment
+##$VisuSeriesReferenceTypeId=( 65 )
+<2.16.756.5.5.100.8323328.27873.1744542415.1>
+$$ @vis= VisuSeriesReferenceUid VisuSeriesReferenceTypeId VisuSeries
+##$VisuManufacturer=( 65 )
+<Bruker BioSpin MRI GmbH>
+##$VisuAcqSoftwareVersion=( 65 )
+<6.0.1>
+$$ @vis= VisuCoilReceive VisuCoilTransmit VisuContrastAgent VisuManufacturer
+##$VisuInstitution=( 65 )
+<CityU>
+##$VisuStation=( 65 )
+<BioSpec 3T>
+##$VisuSystemOrderNumber=( 65 )
+<10264177>
+$$ @vis= VisuAcqSoftwareVersion VisuInstitution VisuStation
+$$ @vis= VisuSystemOrderNumber VisuEquipment VisuAcquisition VisuMpi
+$$ @vis= VisuDepricated Visu
+##END=
+$$ File finished by PARX at 2025-04-13 19:06:59.378 +0800

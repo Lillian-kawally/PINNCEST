@@ -1,0 +1,39 @@
+##TITLE= Parameter file, TOPSPIN		Version 3.1PV
+##JCAMPDX= 5.0
+##DATATYPE= Parameter Values
+##NPOINTS= 30	$$ modification sequence number
+##ORIGIN= Bruker BioSpin MRI GmbH
+##OWNER= nmrsu
+$$ 2024-06-27 20:04:55.280 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/conf/instr/spect/specpar
+$$ process /opt/PV6.0.1/prog/mod/cprserver
+##$BF1= 128.3
+##$BF2= 128.3
+##$BF3= 128.3
+##$HPPRECH= (0..15)
+-1 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+##$NUC1= <1H>
+##$NUC2= <off>
+##$NUC3= <off>
+##$NUC4= <off>
+##$NUC5= <off>
+##$NUC6= <off>
+##$NUC7= <off>
+##$NUC8= <off>
+##$PRECHAN= (0..15)
+-1 1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+##$RECPRE= (0..15)
+-1 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+##$RECSEL= (0..15)
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$SELREC= (0..9)
+0 0 0 0 0 0 0 0 0 0
+##$SFO1= 128.3
+##$SFO2= 128.3
+##$SFO3= 128.3
+##$SFO4= 128.3
+##$SFO5= 128.3
+##$SFO6= 128.3
+##$SFO7= 128.3
+##$SFO8= 128.3
+##END=

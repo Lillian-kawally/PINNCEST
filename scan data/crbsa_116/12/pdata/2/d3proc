@@ -1,0 +1,36 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-04-13 19:06:59.367 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250413_170207_Huabing_Phantom_Cr_Gln_Conc_pH_12_1_116/12/pdata/2/d3proc
+$$ process /opt/PV6.0.1/prog/mod/xtip
+##$SEQTYPE=slices
+##$DATTYPE=ip_int
+##$IM_SIX=64
+##$IM_SIY=64
+##$IM_SIZ=5
+##$IM_SIT=1
+##$SIM_SIX=64
+##$SIM_SIY=64
+##$SIM_SIZ=5
+##$SIM_SIT=1
+##$SIM_X0=0
+##$SIM_Y0=0
+##$SIM_Z0=0
+##$SIM_T0=0
+##$CEN_SLC=3
+##$THRESH=( 16 )
+60 255 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$D3_DESC=( 128 )
+<Parametric image for T2 relaxation: y=A+C*exp(-t/T2) produced from 
+/opt/PV6.0.1/data/mri/20250413_170207_Huabing_Phantom_Cr_Gln>
+##$PR_STA=( 16 )
+3.5 3.5 0.200000002980232 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$PR_STP=( 16 )
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 8 32
+$$ @vis= DATTYPE IM_SIX IM_SIY IM_SIZ SIM_SIZ SIM_Z0 THRESH D3_DESC PR_STA
+$$ @vis= PR_STP D3
+##END=
+$$ File finished by PARX at 2025-04-13 19:06:59.367 +0800

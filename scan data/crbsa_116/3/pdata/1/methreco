@@ -1,0 +1,15 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-04-13 17:13:55.387 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250413_170207_Huabing_Phantom_Cr_Gln_Conc_pH_12_1_116/3/pdata/1/methreco
+$$ process /opt/PV6.0.1/prog/bin/parxserver
+##$RetroFrequencyLock_OnOff=Off
+##$Edc_OnOff=On
+##$EdcManualFilter=No
+##$EdcFilterWidthHz=120
+$$ @vis= RetroFrequencyLock_OnOff Edc_OnOff EdcManualFilter MethodRecoGroup
+##END=
+$$ File finished by PARX at 2025-04-13 17:13:55.388 +0800

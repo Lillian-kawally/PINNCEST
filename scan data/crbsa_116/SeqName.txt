@@ -1,0 +1,12 @@
+Exp1 1_Localizer 
+Exp2 T2W_TurboRARE 
+Exp4 2_Localized_shim_manualshim
+Exp3 2_Localized_shim_manualshim 
+Exp5 T2_TurboRARE_shim 
+Exp11 T1map_RARE64 
+Exp12 T2map_MSME64 
+Exp13 B1Map_RARE_60deg 
+Exp14 B1Map_RARE_120deg 
+Exp15 cestRARE_0.6uT 
+Exp18 cestRARE_1.0uT 
+Exp19 cestRARE_2.0uT 

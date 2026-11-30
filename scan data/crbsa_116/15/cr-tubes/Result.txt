@@ -1,0 +1,14 @@
+Guan : 
+3 : mean f (mM): 308.0 | mean k (Hz) : 227.0
+4 : mean f (mM): 281.0 | mean k (Hz) : 200.8
+5 : mean f (mM): 227.4 | mean k (Hz) : 162.5
+6 : mean f (mM): 287.1 | mean k (Hz) : 329.2
+1 : mean f (mM): 180.2 | mean k (Hz) : 361.2
+2 : mean f (mM): 117.0 | mean k (Hz) : 347.8
+Amide : 
+3 : mean f (mM): 267.9 | mean k (Hz) : 130.8
+4 : mean f (mM): 284.0 | mean k (Hz) : 145.2
+5 : mean f (mM): 309.1 | mean k (Hz) : 144.0
+6 : mean f (mM): 234.7 | mean k (Hz) : 116.0
+1 : mean f (mM): 245.5 | mean k (Hz) : 143.6
+2 : mean f (mM): 240.4 | mean k (Hz) : 164.1

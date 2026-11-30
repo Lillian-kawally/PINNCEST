@@ -1,0 +1,30 @@
+##TITLE=Parameter List, ParaVision 6.0.1
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin MRI GmbH
+##OWNER=mri
+$$ 2025-04-13 17:13:48.277 +0800  mri@CZC7238NT1
+$$ /opt/PV6.0.1/data/mri/20250413_170207_Huabing_Phantom_Cr_Gln_Conc_pH_12_1_116/3/AdjStatePerScan
+$$ process /opt/PV6.0.1/prog/mod/pipe
+##$AdjScanStateCompleted=Yes
+##$AdjScanStateAdjName=( 5, 128 )
+<AutoLocShim> <AutoSF> <SHIM_Scan> <ReferenceScan> <RCVR_Standard>
+##$AdjScanStateCategory=( 5 )
+SHIM FREQ SHIM OTHERADJ RCVR
+##$AdjScanStateTime=( 5 )
+<2025-04-13T17:08:26,144+0800> <2025-04-13T17:10:13,416+0800> 
+<2025-04-13T17:13:15,063+0800> <2025-04-13T17:13:15,297+0800> 
+<2025-04-13T17:13:28,748+0800>
+##$AdjScanStateExpno=( 5 )
+900001 900002 3 3 3
+##$AdjScanStateState=( 5 )
+adj_successful adj_successful adj_successful adj_successful adj_successful
+##$AdjScanStateResultId=( 5, 65 )
+<2.16.756.5.5.100.8323328.171983.1744535305.10> 
+<2.16.756.5.5.100.8323328.174303.1744535413.11> 
+<2.16.756.5.5.100.8323328.181757.1744535540.18> <> 
+<2.16.756.5.5.100.8323328.181757.1744535540.20>
+##$AdjScanStateMethod=( 5, 128 )
+<Bruker:STEAM> <Bruker:STEAM> <Bruker:AdjShim> <Bruker:STEAM> <Bruker:STEAM>
+##END=
+$$ File finished by PARX at 2025-04-13 17:13:48.277 +0800
